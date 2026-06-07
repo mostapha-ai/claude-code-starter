@@ -1,0 +1,31 @@
+{
+  "name": "claude-code-starter",
+  "version": "1.0.0",
+  "description": "Set up Claude Code in any project in seconds. Generates CLAUDE.md, settings, hooks, and installs recommended skills.",
+  "main": "index.js",
+  "bin": {
+    "claude-code-starter": "./index.js"
+  },
+  "keywords": [
+    "claude-code",
+    "claude",
+    "anthropic",
+    "ai",
+    "developer-tools",
+    "cli",
+    "scaffold",
+    "starter",
+    "mcp",
+    "skills"
+  ],
+  "author": "Mostapha Abenay <mostapha.abenay@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mostapha-ai/claude-code-starter.git"
+  },
+  "homepage": "https://github.com/mostapha-ai/claude-code-starter#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
